@@ -1,0 +1,31 @@
+/* CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Root settings */
+:root {
+  font-family: Roboto, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* Body styling */
+body {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  color: #212121;
+}
+
+/* Anchor tag reset */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Smooth rendering */
+html {
+  scroll-behavior: smooth;
+}

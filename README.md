@@ -1,9 +1,11 @@
 
 experiment - 2
+
+
 This repository contains four experiments demonstrating UI design using React, Bootstrap, and Material UI.
 Each experiment focuses on using component libraries to build responsive and reusable user interfaces.
 
-🔬 Experiment–1: Designing UI Using Bootstrap Components
+🔬 Experiment–2.1: Designing UI Using Bootstrap Components
 Aim
 
 To design a responsive user interface using a component library (Bootstrap) in a Single Page Application.
@@ -39,7 +41,7 @@ Outcome
 
 A responsive React UI using Bootstrap components was successfully designed.
 
-🔬 Experiment–2: Card-Based Layout Using Bootstrap
+🔬 Experiment–2.2: Card-Based Layout Using Bootstrap
 Aim
 
 To create a card-based UI layout using Bootstrap components.
@@ -66,7 +68,7 @@ Outcome
 
 A responsive card-based layout using Bootstrap was implemented successfully.
 
-🔬 Experiment–3: UI Design Using Material UI Components
+🔬 Experiment–2.3: UI Design Using Material UI Components
 Aim
 
 To design a user interface using Material UI components in React.
@@ -93,7 +95,7 @@ Outcome
 
 A modern and visually appealing UI using Material UI components was successfully developed.
 
-🔬 Experiment–4: Responsive Navigation Bar Using Component Library
+🔬 Experiment–2.4: Responsive Navigation Bar Using Component Library
 Aim
 
 To design a responsive navigation bar using a UI component library.
